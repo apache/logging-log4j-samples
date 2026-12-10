@@ -102,7 +102,7 @@
     <httpclient.version>4.5.14</httpclient.version>
     <jackson.version>2.23.0</jackson.version>
     <joda-time.version>2.15.1</joda-time.version>
-    <kotlin.version>2.4.21</kotlin.version>
+    <kotlin.version>2.5.0</kotlin.version>
     <snakeyaml.version>2.7</snakeyaml.version>
     <slf4j.version>2.0.20</slf4j.version>
   </properties>
